@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Panel Admin (CineTick)</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .sidebar { min-height: 100vh; background-color: #212529; color: white; padding-top: 20px; }
+        .sidebar a { color: #adb5bd; text-decoration: none; display: block; padding: 10px 20px; }
+        .sidebar a:hover, .sidebar a.active { background-color: #343a40; color: white; }
+    </style>
+</head>
+<body>
+
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-2 sidebar px-0">
+                <h5 class="text-center mb-4">👑 CineTick Admin</h5>
+                <a href="#" class="active">📊 Dashboard Admin</a>
+                <a href="#">🎬 Manajemen Film</a>
+                <a href="#">📅 Jadwal Tayang</a>
+                <a href="#">🎟️ Transaksi Masuk</a>
+                <a href="#">📈 Laporan Pendapatan</a>
+                <hr>
+                <a href="#" class="text-danger">Keluar</a>
+            </div>
+
+            <div class="col-md-10 p-4">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h2>Ringkasan Statistik Bioskop</h2>
+                    <span class="text-muted">Halo, Petugas Admin</span>
+                </div>
+
+                <div class="row g-3 mb-4">
+                    <div class="col-md-4">
+                        <div class="card p-3 bg-light border-start border-primary border-4">
+                            <h6>Total Film Aktif</h6>
+                            <h3>8 Judul</h3>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card p-3 bg-light border-start border-success border-4">
+                            <h6>Tiket Terjual Hari Ini</h6>
+                            <h3>142 Tiket</h3>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card p-3 bg-light border-start border-warning border-4">
+                            <h6>Pendapatan Hari Ini</h6>
+                            <h3>Rp 5.680.000</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card p-3">
+                    <h5 class="card-title mb-3">Transaksi Terakhir Masuk</h5>
+                    <table class="table table-striped table-hover">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>No Transaksi</th>
+                                <th>Nama Customer</th>
+                                <th>Judul Film</th>
+                                <th>Kursi</th>
+                                <th>Status</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>TX-8801</td>
+                                <td>Budi Santoso</td>
+                                <td>Judul Film 2</td>
+                                <td>B3, B4</td>
+                                <td><span class="badge bg-success">Berhasil</span></td>
+                                <td><button class="btn btn-sm btn-outline-dark">Detail</button></td>
+                            </tr>
+                            <tr>
+                                <td>TX-8802</td>
+                                <td>Siti Aminah</td>
+                                <td>Judul Film 1</td>
+                                <td>F12</td>
+                                <td><span class="badge bg-success">Berhasil</span></td>
+                                <td><button class="btn btn-sm btn-outline-dark">Detail</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
